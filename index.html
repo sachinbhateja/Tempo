@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempo Daily Streak</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="gradient-bg">
+        <div class="g1"></div>
+        <div class="g2"></div>
+    </div>
+
+    <main class="app-container">
+        <nav class="glass-header">
+            <div class="logo-area">
+                <div class="logo-icon">⏳</div>
+                <span class="logo-text">Tempo<span class="highlight">Streak</span></span>
+            </div>
+            <div id="walletBadge" class="wallet-pill hidden">Not Connected</div>
+        </nav>
+
+        <section class="hero-section">
+            <div class="streak-circle">
+                <div class="streak-inner">
+                    <span class="fire">⚡</span>
+                    <h1 id="streakDisplay">0</h1>
+                    <span class="label">Current Streak</span>
+                </div>
+                <div class="ring"></div>
+            </div>
+
+            <div class="status-card">
+                <p id="timer" class="timer">Connect wallet to start</p>
+                <p id="status" class="status-sub">Ready to check in</p>
+            </div>
+        </section>
+
+        <section class="action-area">
+            <button id="connectBtn" class="btn btn-primary">Connect Tempo</button>
+            <button id="checkInBtn" class="btn btn-success hidden" disabled>Check In</button>
+        </section>
+
+        <section class="leaderboard-panel">
+            <div class="panel-header">
+                <h3>🏆 Leaderboard</h3>
+            </div>
+            <ul id="leaderboardList" class="leaderboard-list">
+                <li class="empty-state">Loading data...</li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
